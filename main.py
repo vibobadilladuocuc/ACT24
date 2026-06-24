@@ -18,7 +18,10 @@ while True:
         opcion = int(input("Seleccione: \n"))
         match opcion:
             case 1:
-                pass
+                nombre = input("Ingrese nombre: \n").title()
+                clase = input("Ingrese Clase: \n")
+                nivel = int(input("Ingrese nivel: \n"))
+                agregar(nombre,clase,nivel)
             case 2:
                 pass
             case 3:
